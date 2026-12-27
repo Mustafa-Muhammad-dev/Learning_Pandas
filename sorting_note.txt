@@ -1,0 +1,2 @@
+For sorting all you need to do is df.sort_values(Column, ascending = True or Flalse)
+it is pretty simple and not worth creating a whole new code file for it.
